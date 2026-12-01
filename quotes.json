@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-30T12:53:18+09:00",
+  "updatedAt": "2026-12-01T20:25:31+09:00",
   "quotes": [
+    {
+      "id": "eliot-unhistoric-acts",
+      "text": "世界が少しずつ良くなっていくのは、歴史に残らない行いのおかげでもある。",
+      "original": "The growing good of the world is partly dependent on unhistoric acts.",
+      "author": "ジョージ・エリオット",
+      "authorBio": "19世紀イギリスの小説家(本名メアリー・アン・エヴァンズ)。『ミドルマーチ』など、人間心理を深く描いた作品で知られる。",
+      "background": "『ミドルマーチ』の結びに書かれた言葉。名も残らない無数の人々の誠実な行いが、世界を少しずつ良くしていると説いている。",
+      "source": "https://en.wikiquote.org/wiki/George_Eliot",
+      "uncertain": false,
+      "tags": [
+        "誠実",
+        "人生",
+        "貢献"
+      ],
+      "addedAt": "2026-12-01",
+      "featuredDate": "2026-12-01"
+    },
     {
       "id": "tubman-liberty-death",
       "text": "私はこう心に決めていた。自分には自由か死か、そのどちらかを手にする権利がある。片方を得られないなら、もう片方を得ようと。",
