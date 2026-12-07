@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-06T12:39:22+09:00",
+  "updatedAt": "2026-12-07T12:57:19+09:00",
   "quotes": [
+    {
+      "id": "maathai-plant-tree",
+      "text": "穴を掘り、木を植え、水をやって、それを生き延びさせるまでは、何もしたことにはならない。それはただ話しているだけだ。",
+      "original": "Until you dig a hole, you plant a tree, you water it and make it survive, you haven't done a thing. You are just talking.",
+      "author": "ワンガリ・マータイ",
+      "authorBio": "ケニアの環境活動家・政治家。「グリーンベルト運動」を創設して植樹活動を広め、アフリカ人女性として初めてノーベル平和賞を受賞した。",
+      "background": "2006年4月、ゴールドマン環境賞の授賞式に招かれて行ったスピーチの一節（本人は1991年の受賞者）。言葉より行動を、そして最後までやり遂げることの大切さを説く。",
+      "source": "https://en.wikiquote.org/wiki/Wangari_Maathai",
+      "uncertain": false,
+      "tags": [
+        "行動",
+        "継続",
+        "実践"
+      ],
+      "addedAt": "2026-12-07",
+      "featuredDate": "2026-12-07"
+    },
     {
       "id": "hinohara-chosen",
       "text": "人間は、頭も体も使えば使うほどよくなるということが第一です。……いままでにやったことがないことに挑戦することです。",
