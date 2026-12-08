@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-07T12:57:19+09:00",
+  "updatedAt": "2026-12-08T16:59:02+09:00",
   "quotes": [
+    {
+      "id": "tenzing-lucky-man",
+      "text": "私は幸運な男だ。夢を持ち、それがかなった。そんなことは、人にはめったに起こらない。",
+      "original": "I am a lucky man. I have had a dream, and it has come true, and that is not a thing that happens often to men.",
+      "author": "テンジン・ノルゲイ",
+      "authorBio": "シェルパの登山家。1953年5月29日、エドモンド・ヒラリーとともに人類で初めてエベレスト山頂に立った。7度目の挑戦でつかんだ快挙だった。",
+      "background": "自伝『Tiger of the Snows』(1955年。英国版の題は『Man of Everest』)の冒頭の言葉。長年の夢だったエベレスト登頂を7度目の挑戦で成し遂げた喜びと感謝を語る。ヒラリーの言葉として紹介されることもあるが、本人の自伝の一節である。",
+      "source": "https://ja.wikipedia.org/wiki/テンジン・ノルゲイ",
+      "uncertain": false,
+      "tags": [
+        "夢",
+        "幸福",
+        "挑戦"
+      ],
+      "addedAt": "2026-12-08",
+      "featuredDate": "2026-12-08"
+    },
     {
       "id": "maathai-plant-tree",
       "text": "穴を掘り、木を植え、水をやって、それを生き延びさせるまでは、何もしたことにはならない。それはただ話しているだけだ。",
